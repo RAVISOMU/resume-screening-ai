@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+streamlit
+pymupdf
+python-docx
+spacy
+sentence-transformers
+faiss-cpu
+scikit-learn
+openai
+python-multipart
+pdfplumber
